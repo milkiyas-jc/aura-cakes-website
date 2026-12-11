@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fbf4f1">
+  <meta name="description" content="Create a celebration cake that feels like yours. Explore Aura Cakes in Klagenfurt and design your own cake.">
+  <title>Aura Cakes | Made for your moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="announcement">Handmade with love in Klagenfurt · Custom cakes for your special moments</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Aura Cakes home"><span class="brand-mark">A</span><span>AURA <i>CAKES</i></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#gallery">Our cakes</a><a href="#how">How it works</a><a href="#about">Our story</a>
+      <a class="nav-cta" href="#builder">Create your cake <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span> MADE FOR YOUR MOMENTS</span>
+        <h1>A little sweetness.<br><em>A lot of meaning.</em></h1>
+        <p>Thoughtful, handmade cakes designed around your celebration, your taste and your story. Aura Cakes is a cake-ordering website designed to help customers create and customize cakes for special occasions. The main idea is to make ordering a personalized cake simple, attractive, and convenient.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#builder">Design your cake <span>↗</span></a><a class="text-link" href="#gallery">Explore our creations <span>→</span></a></div>
+        <div class="hero-note"><span class="note-stars">✳ ✳ ✳</span><span>Personalised · Handmade · Made with care</span></div>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="/images/cake-01.jpg" alt="Handmade cream cake decorated with cherries and chocolate shavings">
+        <div class="hero-sticker"><span>BAKED</span><strong>with<br>love</strong><span>JUST FOR YOU</span></div>
+        <div class="image-caption">A cake as special as the moment.</div>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div><span class="strip-icon">✳</span><strong>Your idea, our hands.</strong></div>
+      <p>From the first flavour choice to the final flourish, let's create something worth celebrating.</p>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading"><div><span class="eyebrow">A TASTE OF AURA</span><h2>Made with love.<br><em>Remembered forever.</em></h2></div><p>Every cake is made to order. Browse a few of our creations and find the details that inspire you.</p></div>
+      <div class="gallery-grid" id="galleryGrid">
+        <figure class="gallery-card gallery-large"><img src="/images/cake-01.jpg" alt="Cherry and chocolate cream cake"><figcaption><span>01 / CLASSIC</span><strong>Cherry chocolate</strong></figcaption></figure>
+        <figure class="gallery-card"><img src="/images/cake-04.jpg" alt="Pink fondant birthday cake with flowers"><figcaption><span>02 / ELEGANT</span><strong>Blush celebration</strong></figcaption></figure>
+        <figure class="gallery-card"><img src="/images/cake-02.jpg" alt="Sage green birthday cake"><figcaption><span>03 / TIMELESS</span><strong>Sage & gold</strong></figcaption></figure>
+        <figure class="gallery-card"><img src="/images/cake-13.jpg" alt="Chocolate cake with cookie decoration"><figcaption><span>04 / CHOCOLATE</span><strong>Cookie dream</strong></figcaption></figure>
+        <figure class="gallery-card"><img src="/images/cake-06.jpg" alt="Pale green cake with piped borders"><figcaption><span>05 / MINIMAL</span><strong>Soft mint</strong></figcaption></figure>
+        
+      </div>
+      <div class="gallery-foot"><span>REAL CAKES · REAL MOMENTS</span><a href="#builder">Create a design inspired by these <span>↗</span></a></div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section section-heading"><div><span class="eyebrow">SIMPLE AS A SLICE</span><h2>Your cake, <em>your way.</em></h2></div><p>A few thoughtful choices are all it takes. We'll take care of the baking and decorating.</p></div>
+      <div class="steps-row">
+        <article><span class="step-no">01</span><div class="step-symbol">◒</div><h3>Choose your base</h3><p>Pick your cake flavour, filling and size.</p></article>
+        <article><span class="step-no">02</span><div class="step-symbol">✿</div><h3>Make it yours</h3><p>Choose a finish, colours and decorations.</p></article>
+        <article><span class="step-no">03</span><div class="step-symbol">✧</div><h3>See your preview</h3><p>Get an AI-generated visual of your idea.</p></article>
+        <article><span class="step-no">04</span><div class="step-symbol">♡</div><h3>Send your request</h3><p>Share your details and we'll be in touch.</p></article>
+      </div>
+    </section>
+
+    <section class="builder-section" id="builder">
+      <div class="builder-top">
+        <div><span class="eyebrow">THE AURA CAKE STUDIO</span><h2>Let's make your <em>dream cake.</em></h2><p>Build your cake step by step. Your choices will come together in a personalised preview.</p></div>
+        <div class="builder-side-note">A LITTLE NOTE<br><strong>Every cake is handmade.</strong><br>Your preview is a visual guide; final details are confirmed with our baker.</div>
+      </div>
+      <div class="builder-shell">
+        <aside class="builder-aside">
+          <div class="aside-title">YOUR DESIGN JOURNEY</div>
+          <div class="progress-list" id="progressList">
+            <div class="progress-item active" data-progress="0"><span>01</span><b>Occasion & size</b></div>
+            <div class="progress-item" data-progress="1"><span>02</span><b>Cake base</b></div>
+            <div class="progress-item" data-progress="2"><span>03</span><b>Filling</b></div>
+            <div class="progress-item" data-progress="3"><span>04</span><b>Outer finish</b></div>
+            <div class="progress-item" data-progress="4"><span>05</span><b>Decorations</b></div>
+            <div class="progress-item" data-progress="5"><span>06</span><b>AI preview</b></div>
+            <div class="progress-item" data-progress="6"><span>07</span><b>Your details</b></div>
+          </div>
+          <div class="aside-bottom"><span>✳</span><p>Have a special idea?<br><strong>We'd love to hear it.</strong></p></div>
+        </aside>
+
+        <div class="builder-main">
+          <div class="builder-mobile-progress"><span id="mobileStepLabel">STEP 01 OF 07</span><div class="progress-track"><i id="progressBar"></i></div></div>
+          <div class="builder-step active" data-step="0">
+            <span class="eyebrow">FIRST THINGS FIRST</span><h3>What are we celebrating?</h3><p class="step-desc">Tell us a little about your occasion and how many people will share the cake.</p>
+            <div class="field-label">OCCASION</div>
+            <div class="choice-grid" data-choice="occasion">
+              <button class="choice selected" data-value="Birthday"><span>🎂</span>Birthday</button><button class="choice" data-value="Wedding"><span>💍</span>Wedding</button><button class="choice" data-value="Anniversary"><span>♡</span>Anniversary</button><button class="choice" data-value="Graduation"><span>🎓</span>Graduation</button><button class="choice" data-value="Baby shower"><span>🧸</span>Baby shower</button><button class="choice" data-value="Other celebration"><span>✳</span>Other</button>
+            </div>
+            <div class="form-two">
+              <label>CAKE SIZE<select id="size"><option value="Small (6 inch / 8–10 servings)">Small · 6 inch / 8–10 servings</option><option value="Medium (8 inch / 12–16 servings)" selected>Medium · 8 inch / 12–16 servings</option><option value="Large (10 inch / 20–25 servings)">Large · 10 inch / 20–25 servings</option><option value="Custom size">Custom size</option></select></label>
+              <label>SHAPE<select id="shape"><option>Round</option><option>Heart</option><option>Square</option><option>Other / discuss</option></select></label>
+            </div>
+            <label class="full-label">HOW MANY GUESTS? <span id="guestValue">14</span><input type="range" id="guests" min="4" max="40" value="14"></label>
+          </div>
+
+          <div class="builder-step" data-step="1">
+            <span class="eyebrow">THE DELICIOUS FOUNDATION</span><h3>Choose your cake base.</h3><p class="step-desc">Light and fluffy, rich and chocolatey, or something a little different?</p>
+            <div class="option-cards" data-choice="base">
+              <button class="option-card selected" data-value="Vanilla sponge"><span class="option-emoji">🍰</span><strong>Vanilla sponge</strong><small>Light, soft & classic</small></button>
+              <button class="option-card" data-value="Chocolate sponge"><span class="option-emoji">🍫</span><strong>Chocolate</strong><small>Rich & deeply chocolatey</small></button>
+              <button class="option-card" data-value="Lemon sponge"><span class="option-emoji">🍋</span><strong>Lemon</strong><small>Fresh & citrusy</small></button>
+              <button class="option-card" data-value="Red velvet"><span class="option-emoji">❤️</span><strong>Red velvet</strong><small>Soft & velvety</small></button>
+              <button class="option-card" data-value="Coconut sponge"><span class="option-emoji">🥥</span><strong>Coconut</strong><small>Delicate & tropical</small></button>
+              <button class="option-card" data-value="Nut sponge"><span class="option-emoji">🌰</span><strong>Nut</strong><small>Warm & aromatic</small></button>
+            </div>
+            <label class="full-label">ANYTHING WE SHOULD KNOW? <textarea id="baseNote" rows="2" placeholder="e.g. A lighter sponge, less sweet..."></textarea></label>
+          </div>
+
+          <div class="builder-step" data-step="2">
+            <span class="eyebrow">A LITTLE LAYER OF LOVE</span><h3>Pick your filling.</h3><p class="step-desc">The delicious middle that brings every slice together.</p>
+            <div class="option-cards" data-choice="filling">
+              <button class="option-card selected" data-value="Vanilla buttercream"><span class="option-emoji">🤍</span><strong>Vanilla cream</strong><small>Silky & smooth</small></button>
+              <button class="option-card" data-value="Chocolate ganache"><span class="option-emoji">🍫</span><strong>Chocolate ganache</strong><small>Rich & indulgent</small></button>
+              <button class="option-card" data-value="Strawberry cream"><span class="option-emoji">🍓</span><strong>Strawberry</strong><small>Fruity & sweet</small></button>
+              <button class="option-card" data-value="Raspberry filling"><span class="option-emoji">🫐</span><strong>Raspberry</strong><small>Fresh & tangy</small></button>
+              <button class="option-card" data-value="Lemon curd"><span class="option-emoji">🍋</span><strong>Lemon curd</strong><small>Bright & zesty</small></button>
+              <button class="option-card" data-value="Caramel cream"><span class="option-emoji">🍯</span><strong>Caramel</strong><small>Buttery & sweet</small></button>
+            </div>
+          </div>
+
+          <div class="builder-step" data-step="3">
+            <span class="eyebrow">THE OUTER FINISH</span><h3>Choose your cake's look.</h3><p class="step-desc">This is the final canvas for your design.</p>
+            <div class="finish-grid" data-choice="finish">
+              <button class="finish-card selected" data-value="Buttercream"><img src="/images/cake-08.jpg" alt="Buttercream finish"><strong>Buttercream</strong><small>Soft, creamy & versatile</small></button>
+              <button class="finish-card" data-value="Chocolate ganache"><img src="/images/cake-13.jpg" alt="Chocolate finish"><strong>Chocolate ganache</strong><small>Smooth & elegant</small></button>
+              <button class="finish-card" data-value="Fondant"><img src="/images/cake-04.jpg" alt="Fondant finish"><strong>Fondant</strong><small>Clean & perfect for details</small></button>
+            </div>
+            <div class="form-two">
+              <label>FINISH COLOUR<select id="colour"><option>Ivory / cream</option><option>Blush pink</option><option>Sage green</option><option>Pastel blue</option><option>Chocolate brown</option><option>Butter yellow</option><option>Black & gold</option><option>Custom colour</option></select></label>
+              <label>TEXTURE<select id="texture"><option>Smooth finish</option><option>Soft textured finish</option><option>Vintage piping</option><option>Rustic finish</option></select></label>
+            </div>
+          </div>
+
+          <div class="builder-step" data-step="4">
+            <span class="eyebrow">THE PERSONAL TOUCH</span><h3>Let's add the details.</h3><p class="step-desc">Choose the little details that make this cake uniquely yours.</p>
+            <div class="field-label">DECORATION STYLE</div>
+            <div class="choice-grid decor-grid" data-choice="decor">
+              <button class="choice selected" data-value="Piped buttercream flowers"><span>🌸</span>Buttercream flowers</button><button class="choice" data-value="Fresh fruit"><span>🍓</span>Fresh fruit</button><button class="choice" data-value="Chocolate shavings"><span>🍫</span>Chocolate shavings</button><button class="choice" data-value="Gold details"><span>✨</span>Gold details</button><button class="choice" data-value="Pearls and sprinkles"><span>◦</span>Pearls & sprinkles</button><button class="choice" data-value="Minimal decoration"><span>♡</span>Minimal</button><button class="choice" data-value="Oreo cookies"><span>🍪</span>Cookie decoration</button><button class="choice" data-value="Custom floral design"><span>🌷</span>Custom floral</button>
+            </div>
+            <div class="form-two">
+              <label>DECORATION COLOUR<select id="decorColour"><option>Matching the cake</option><option>White & gold</option><option>Pink & cream</option><option>Sage & ivory</option><option>Pastel mix</option><option>Chocolate tones</option></select></label>
+              <label>TOP MESSAGE<input id="message" maxlength="45" placeholder="e.g. Happy Birthday Emma"></label>
+            </div>
+            <label class="full-label">EXTRA DETAILS <textarea id="extraNote" rows="3" placeholder="Any reference, theme, allergies or special requests?"></textarea></label>
+          </div>
+
+          <div class="builder-step" data-step="5">
+            <span class="eyebrow">A LITTLE MAGIC</span><h3>Meet your cake idea.</h3><p class="step-desc">We'll turn your choices into a visual concept. You can go back and change anything before sending your request.</p>
+            <div class="preview-layout">
+              <div class="preview-image-box" id="previewBox"><div class="preview-placeholder"><span>✧</span><strong>Your cake will appear here</strong><small>Generate an AI visual based on your design.</small></div></div>
+              <div class="preview-details"><span class="field-label">YOUR DESIGN</span><div id="previewSummary" class="summary-list"></div><button class="button button-dark generate-btn" id="generatePreview">✧ Generate my AI preview</button><p class="fine-print">AI previews are concept images and may differ from the finished handmade cake. Please don't use them as exact production specifications.</p><div id="previewStatus" class="status-text" aria-live="polite"></div></div>
+            </div>
+          </div>
+
+          <div class="builder-step" data-step="6">
+            <span class="eyebrow">ALMOST THERE</span><h3>Where can we reach you?</h3><p class="step-desc">Send your cake request and we'll contact you to discuss availability, final design and pricing.</p>
+            <div class="contact-preview" id="contactPreview"><span>YOUR CAKE</span><strong>Design preview will be attached to your request.</strong></div>
+            <form id="orderForm">
+              <div class="form-two">
+                <label>YOUR NAME *<input name="name" required autocomplete="name" placeholder="Full name"></label>
+                <label>EMAIL ADDRESS *<input name="email" required type="email" autocomplete="email" placeholder="you@example.com"></label>
+                <label>PHONE NUMBER *<input name="phone" required type="tel" autocomplete="tel" placeholder="+43 ..."></label>
+                <label>EVENT DATE *<input name="eventDate" required type="date"></label>
+                <label>HOW WOULD YOU LIKE TO RECEIVE IT?<select name="fulfilment"><option>Collection</option><option>Delivery (subject to availability)</option><option>Let's discuss</option></select></label>
+                <label>YOUR LOCATION<input name="location" placeholder="City / postcode"></label>
+              </div>
+              <label class="full-label">ANYTHING ELSE? <textarea name="contactNote" rows="2" placeholder="Best time to contact you, extra notes..."></textarea></label>
+              <label class="consent"><input type="checkbox" required> I agree that Aura Cakes may contact me about this cake request. *</label>
+              <button class="button button-dark submit-order" type="submit">Send my cake request <span>↗</span></button>
+              <p class="fine-print">This is a request, not a confirmed order. We'll confirm availability and price with you personally.</p>
+              <div id="orderStatus" class="status-text" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="builder-controls"><button class="back-btn" id="backBtn" disabled>← Back</button><span id="stepCounter">01 / 07</span><button class="button button-dark next-btn" id="nextBtn">Continue <span>→</span></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image"><img src="/images/cake-03.jpg" alt="Hand-decorated celebration cake"></div>
+      <div class="about-copy"><span class="eyebrow">THE AURA PROMISE</span><h2>Not just a cake.<br><em>A moment made sweeter.</em></h2><p>Aura Cakes is built around a simple idea: celebrations deserve something personal. We bring handcrafted baking together with an easy, visual way to share your ideas and create a cake that feels like yours.</p><p>Based in Klagenfurt, we make every cake to order and confirm the details with you before baking.</p><a class="text-link" href="#builder">Let's create something <span>→</span></a></div>
+    </section>
+
+    <section class="closing-cta"><span class="eyebrow">YOUR NEXT CELEBRATION STARTS HERE</span><h2>Make room for <em>something sweet.</em></h2><a class="button button-light" href="#builder">Build your cake <span>↗</span></a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">A</span><span>AURA <i>CAKES</i></span></a><span>Handmade with love in Klagenfurt, Austria.</span><span>© <span id="year"></span> Aura Cakes</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
