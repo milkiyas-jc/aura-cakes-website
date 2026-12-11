@@ -105,4 +105,10 @@ app.get("*", (req, res, next) => {
   if (req.path.startsWith("/api/")) return next();
   res.sendFile(path.join(__dirname, "index.html"));
 });
-app.listen(PORT, () => console.log(`Aura Cakes is running at http://localhost:${PORT}`));
+export default app;
+
+if (process.env.VERCEL !== "1") {
+  app.listen(PORT, () => {
+    console.log(`Aura Cakes running on port ${PORT}`);
+  });
+}
